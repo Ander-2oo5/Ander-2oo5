@@ -1,8 +1,8 @@
 # 👋 Hola, soy Anderson Flores Ruiz
 
-💻 Estudiante de Ingeniería de Sistemas | Desarrollador Web | Soporte Técnico
+💻 Ingeniero de Sistemas | Desarrollador Web Full Stack | Soporte Técnico
 
-Soy un apasionado por la tecnología y el desarrollo de software. Me gusta crear soluciones web que resuelvan problemas reales y aporten valor a las empresas. Actualmente desarrollo proyectos personales y continúo aprendiendo nuevas tecnologías de desarrollo.
+Soy un apasionado por la tecnología y el desarrollo de software Full Stack . Me gusta crear soluciones web que resuelvan problemas reales y aporten valor a las empresas. Actualmente desarrollo proyectos personales y continúo aprendiendo nuevas tecnologías de desarrollo.
 
 ---
 
