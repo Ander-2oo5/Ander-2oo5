@@ -27,6 +27,10 @@ Construyo e integro aplicaciones web *end-to-end* con **Java, Spring Boot, React
 
 ## 🛠️ Proyectos Destacados
 
+### 📊 [Retail Sales & Inventory Analytics — Perú](https://github.com/Ander-2oo5/retail-sales-analytics-peru)
+Proyecto *end-to-end* de **Análisis de Datos y BI**: pipeline ETL en **Python (Pandas/NumPy)** con auditoría de calidad de datos, **Modelo Estrella y KPIs en SQL** (CTEs, Window Functions, Pareto ABC 80/20), medidas **DAX para Power BI** y visualizaciones ejecutivas.  
+**Stack:** Python · Pandas · NumPy · SQL · Power BI · DAX · Matplotlib
+
 ### 💊 [Sistema de Gestión de Farmacia v2.0](https://github.com/Ander-2oo5/Sistema-Farmacia_v2.0)
 Plataforma web administrativa para gestión de farmacia con control de inventario, ventas, autenticación basada en roles con **JWT**, integración con **API de RENIEC** y panel de métricas.  
 **Stack:** Java · Spring Boot · Angular · TypeScript · MySQL · Chart.js
