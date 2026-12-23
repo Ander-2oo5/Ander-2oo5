@@ -1,28 +1,51 @@
-# 👋 Hola, soy Anderson Flores Ruiz
+# 👋 Hola, soy Andersson Flores Ruiz
 
-💻 Ingeniero de Sistemas | Desarrollador Web Full Stack | Soporte Técnico
+💻 **Egresado de Ingeniería de Sistemas e Informática** | **Desarrollador Full Stack & Analista de Datos**
 
-Soy un apasionado por la tecnología y el desarrollo de software Full Stack . Me gusta crear soluciones web que resuelvan problemas reales y aporten valor a las empresas. Actualmente desarrollo proyectos personales y continúo aprendiendo nuevas tecnologías de desarrollo.
+Construyo e integro aplicaciones web *end-to-end* con **Java, Spring Boot, React, Angular y SQL**, además de soluciones de **análisis de datos y visualización con Python y Power BI**. Tengo experiencia en sistemas comerciales de ventas, inventario, comercio electrónico, facturación electrónica para **SUNAT** y reportes de KPIs para la toma de decisiones.
 
 ---
 
 ## 🚀 Sobre mí
 
-* 🎓 Estudiante de **Ingeniería de Sistemas**
-* 💻 Enfocado en **Desarrollo Web Full Stack**
-* 🔧 Experiencia en **Soporte Técnico y área de TI**
-* 🌎 Desarrollo y publicación de **proyectos web reales**
-* 📍 Perú
+- 🎓 Egresado de **Ingeniería de Sistemas e Informática** — Universidad Tecnológica del Perú (UTP)
+- 📊 Formación en **Data Analytics** (OTI - UNI) y **AWS Cloud Practitioner Essentials**
+- 💻 Enfoque en **Desarrollo Web Full Stack (Java / Spring Boot / React / Angular)** y **Análisis de Datos (SQL / Power BI / Python)**
+- 🌐 Portafolio: [andersonfloresruiz.vercel.app](https://andersonfloresruiz.vercel.app)
+- 📍 Nuevo Chimbote, Perú *(Disponible remoto / híbrido)*
 
 ---
 
-## 🧠 Tecnologías y herramientas
+## 🧠 Stack Tecnológico
 
-* **Frontend:** HTML, CSS, Bootstrap, JavaScript, React, Angular
-* **Backend:** Java (Spring Boot), PHP
-* **Base de datos:** MySQL
-* **Herramientas:** Git, GitHub, XAMPP, Postman
-* **Otros:** APIs REST, JWT, diseño de interfaces web
+- **Backend:** Java · Spring Boot · APIs REST · JWT · NestJS · Node.js
+- **Frontend:** React · Angular · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS
+- **Datos y BI:** SQL · MySQL · PostgreSQL · Power BI · Python (`Pandas`, `NumPy`, `Matplotlib`)
+- **Cloud y Herramientas:** Git · GitHub · Docker · AWS Cloud · Swagger / OpenAPI · Postman
+
+---
+
+## 🛠️ Proyectos Destacados
+
+### 💊 [Sistema de Gestión de Farmacia v2.0](https://github.com/Ander-2oo5/Sistema-Farmacia_v2.0)
+Plataforma web administrativa para gestión de farmacia con control de inventario, ventas, autenticación basada en roles con **JWT**, integración con **API de RENIEC** y panel de métricas.  
+**Stack:** Java · Spring Boot · Angular · TypeScript · MySQL · Chart.js
+
+### 🩺 [Sistema de Gestión de Farmacia v1.0](https://github.com/Ander-2oo5/Sistema-Farmacia_v1.0)
+Aplicación full stack para ventas e inventario de farmacia con autenticación segura, gestión de productos/clientes y arquitectura desacoplada cliente-servidor.  
+**Stack:** Java · Spring Boot · React · TypeScript · Vite · MySQL · JWT
+
+### 🧭 [SkillPathAI](https://github.com/Ander-2oo5/SkillPathAI)
+Plataforma EdTech full stack de orientación vocacional, evaluaciones y rutas de aprendizaje con API documentada en **Swagger** y base de datos relacional.  
+**Stack:** React · TypeScript · Tailwind CSS · NestJS · Prisma · PostgreSQL
+
+### ⚔️ [InkaWarrior Web](https://github.com/Ander-2oo5/InkaWarrior_Web)
+Experiencia web interactiva desarrollada con enfoque en diseño moderno, animaciones y arquitectura de componentes.  
+**Stack:** React · TypeScript · Vite · CSS
+
+### 📊 [Sistema Universitario & Análisis de Datos](https://github.com/Ander-2oo5/Sistema-Universitario_PHP)
+Aplicación de gestión académica y análisis de datos en **Python** con procesamiento estadístico y visualización gráfica sobre MySQL.  
+**Stack:** Python · Pandas · NumPy · Matplotlib · MySQL
 
 ---
 
@@ -32,41 +55,9 @@ Soy un apasionado por la tecnología y el desarrollo de software Full Stack . Me
 
 ---
 
-# 🚀 Proyectos Destacados
-
-### 🌐 Servitec
-Sitio web para presentar servicios tecnológicos y soluciones digitales.  
-🔗 https://www.servitec.app
-
-### 💊 Sistema Web de Farmacia
-Sistema de gestión de farmacia con inventario, ventas, clientes y panel administrativo.  
-**Tecnologías:** Spring Boot, Angular y MySQL.
-
-### 🏢 Sistema Web Inmobiliario
-Marketplace web para publicación y gestión de propiedades.  
-**Tecnologías:** React, JavaScript y base de datos relacional.
-
-### ⚔️ Inka Warrior
-Proyecto web interactivo con temática de guerreros incas desarrollado como práctica frontend.
-
----
-
-## 📂 Otros proyectos
-
-En mi GitHub encontrarás proyectos relacionados con:
-
-* Sistemas web administrativos
-* APIs con Spring Boot
-* Aplicaciones frontend
-* Proyectos académicos y experimentos de programación
-
----
-
 ## 📫 Contacto
 
-* GitHub: https://github.com/Ander-2oo5
-* LinkedIn: https://www.linkedin.com/in/andersson-jaren-flores-ruiz-603a9a3a4
-
----
-
-⭐ Siempre estoy aprendiendo nuevas tecnologías y abierto a colaborar en proyectos interesantes.
+- 🌐 **Portafolio:** [andersonfloresruiz.vercel.app](https://andersonfloresruiz.vercel.app)
+- 💼 **LinkedIn:** [linkedin.com/in/andersson-jaren-flores-ruiz-603a9a3a4](https://www.linkedin.com/in/andersson-jaren-flores-ruiz-603a9a3a4/)
+- 📧 **Correo:** andersonfloresruiz@gmail.com
+- 🐙 **GitHub:** [github.com/Ander-2oo5](https://github.com/Ander-2oo5)
