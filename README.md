@@ -39,6 +39,10 @@ Modelo predictivo de fuga de clientes en **Python y Scikit-Learn** comparando Lo
 Pronóstico de demanda diaria por SKU con ingeniería de *lags* y estacionalidad (Gradient Boosting con **MAPE 8.20%**, -40% error vs. baseline), cálculo de **Stock de Seguridad / Punto de Reorden (ROP)** y alertas SQL.  
 **Stack:** Python · Scikit-Learn · Time Series · SQL · Pandas · Matplotlib
 
+### 🎫 [HelpDesk TI & Control de Métricas SLA — Full Stack](https://github.com/Ander-2oo5/helpdesk-sla-fullstack)
+Plataforma empresarial de Mesa de Ayuda TI con autenticación **JWT**, roles (`ADMIN`/`AGENT`/`CLIENT`), cálculo automático de **SLA**, panel de métricas, documentación **Swagger**, pruebas **JUnit 5 + Mockito** y despliegue con **Docker Compose**.  
+**Stack:** Java 17 · Spring Boot 3 · React · TypeScript · PostgreSQL · Docker · Swagger · JUnit 5
+
 ### 💊 [Sistema de Gestión de Farmacia v2.0](https://github.com/Ander-2oo5/Sistema-Farmacia_v2.0)
 Plataforma web administrativa para gestión de farmacia con control de inventario, ventas, autenticación basada en roles con **JWT**, integración con **API de RENIEC** y panel de métricas.  
 **Stack:** Java · Spring Boot · Angular · TypeScript · MySQL · Chart.js
