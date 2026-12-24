@@ -1,79 +1,79 @@
-# 👋 Hola, soy Andersson Flores Ruiz
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00C471&height=120&section=header" alt="header"/>
 
-💻 **Egresado de Ingeniería de Sistemas e Informática** | **Desarrollador Full Stack & Analista de Datos**
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=600&size=26&duration=3800&pause=800&color=00C471&center=true&vCenter=true&width=580&lines=Hola%2C+soy+Andersson+Flores+Ruiz;Desarrollador+Full+Stack+(Java+%C2%B7+React);Analista+de+Datos+%26+BI+(SQL+%C2%B7+Python)" alt="Typing SVG" />
+  </a>
+</div>
 
-Construyo e integro aplicaciones web *end-to-end* con **Java, Spring Boot, React, Angular y SQL**, además de soluciones de **análisis de datos y visualización con Python y Power BI**. Tengo experiencia en sistemas comerciales de ventas, inventario, comercio electrónico, facturación electrónica para **SUNAT** y reportes de KPIs para la toma de decisiones.
-
----
-
-## 🚀 Sobre mí
-
-- 🎓 Egresado de **Ingeniería de Sistemas e Informática** — Universidad Tecnológica del Perú (UTP)
-- 📊 Formación en **Data Analytics** (OTI - UNI) y **AWS Cloud Practitioner Essentials**
-- 💻 Enfoque en **Desarrollo Web Full Stack (Java / Spring Boot / React / Angular)** y **Análisis de Datos (SQL / Power BI / Python)**
-- 🌐 Portafolio: [andersonfloresruiz.vercel.app](https://andersonfloresruiz.vercel.app)
-- 📍 Nuevo Chimbote, Perú *(Disponible remoto / híbrido)*
+<p align="center">
+  <strong>Egresado de Ingeniería de Sistemas e Informática (UTP)</strong> · Data Analytics (UNI) · AWS Cloud Practitioner Essentials<br/>
+  📍 Nuevo Chimbote, Perú <em>(Disponible remoto / híbrido)</em>
+</p>
 
 ---
 
-## 🧠 Stack Tecnológico
-
-- **Backend:** Java · Spring Boot · APIs REST · JWT · NestJS · Node.js
-- **Frontend:** React · Angular · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS
-- **Datos y BI:** SQL · MySQL · PostgreSQL · Power BI · Python (`Pandas`, `NumPy`, `Matplotlib`)
-- **Cloud y Herramientas:** Git · GitHub · Docker · AWS Cloud · Swagger / OpenAPI · Postman
+### 🚀 Sobre mí
+Construyo aplicaciones web *end-to-end* con **Java, Spring Boot, React, Angular y SQL**, y transformo datos operativos en indicadores accionables con **Python, SQL, Power BI y Machine Learning**. Tengo experiencia en sistemas comerciales de ventas, inventario, facturación electrónica para **SUNAT** y analítica de negocio.
 
 ---
 
-## 🛠️ Proyectos Destacados
+### 🧠 Stack Principal
+[![Main Skills](https://skillicons.dev/icons?i=java,spring,react,angular,ts,js,nodejs,nestjs,py,mysql,postgres,html,css,tailwind,bootstrap,git,github,docker,postman)](https://skillicons.dev)
 
-### 📊 [Retail Sales & Inventory Analytics — Perú](https://github.com/Ander-2oo5/retail-sales-analytics-peru)
-Proyecto *end-to-end* de **Análisis de Datos y BI**: pipeline ETL en **Python (Pandas/NumPy)** con auditoría de calidad de datos, **Modelo Estrella y KPIs en SQL** (CTEs, Window Functions, Pareto ABC 80/20), medidas **DAX para Power BI** y visualizaciones ejecutivas.  
-**Stack:** Python · Pandas · NumPy · SQL · Power BI · DAX · Matplotlib
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-### 🤖 [Predicción de Fuga de Clientes (Customer Churn) — ML](https://github.com/Ander-2oo5/customer-churn-prediction-ml)
-Modelo predictivo de fuga de clientes en **Python y Scikit-Learn** comparando Logistic Regression, Random Forest y Gradient Boosting (ROC-AUC `0.8228`), con matriz de confusión, importancia de variables y priorización de retención.  
-**Stack:** Python · Scikit-Learn · Pandas · NumPy · Matplotlib
-
-### 📦 [Pronóstico de Demanda & Optimización de Inventario — ML + SQL](https://github.com/Ander-2oo5/demand-forecasting-inventory-ml)
-Pronóstico de demanda diaria por SKU con ingeniería de *lags* y estacionalidad (Gradient Boosting con **MAPE 8.20%**, -40% error vs. baseline), cálculo de **Stock de Seguridad / Punto de Reorden (ROP)** y alertas SQL.  
-**Stack:** Python · Scikit-Learn · Time Series · SQL · Pandas · Matplotlib
-
-### 🎫 [HelpDesk TI & Control de Métricas SLA — Full Stack](https://github.com/Ander-2oo5/helpdesk-sla-fullstack)
-Plataforma empresarial de Mesa de Ayuda TI con autenticación **JWT**, roles (`ADMIN`/`AGENT`/`CLIENT`), cálculo automático de **SLA**, panel de métricas, documentación **Swagger**, pruebas **JUnit 5 + Mockito** y despliegue con **Docker Compose**.  
-**Stack:** Java 17 · Spring Boot 3 · React · TypeScript · PostgreSQL · Docker · Swagger · JUnit 5
-
-### 💊 [Sistema de Gestión de Farmacia v2.0](https://github.com/Ander-2oo5/Sistema-Farmacia_v2.0)
-Plataforma web administrativa para gestión de farmacia con control de inventario, ventas, autenticación basada en roles con **JWT**, integración con **API de RENIEC** y panel de métricas.  
-**Stack:** Java · Spring Boot · Angular · TypeScript · MySQL · Chart.js
-
-### 🩺 [Sistema de Gestión de Farmacia v1.0](https://github.com/Ander-2oo5/Sistema-Farmacia_v1.0)
-Aplicación full stack para ventas e inventario de farmacia con autenticación segura, gestión de productos/clientes y arquitectura desacoplada cliente-servidor.  
-**Stack:** Java · Spring Boot · React · TypeScript · Vite · MySQL · JWT
-
-### 🧭 [SkillPathAI](https://github.com/Ander-2oo5/SkillPathAI)
-Plataforma EdTech full stack de orientación vocacional, evaluaciones y rutas de aprendizaje con API documentada en **Swagger** y base de datos relacional.  
-**Stack:** React · TypeScript · Tailwind CSS · NestJS · Prisma · PostgreSQL
-
-### ⚔️ [InkaWarrior Web](https://github.com/Ander-2oo5/InkaWarrior_Web)
-Experiencia web interactiva desarrollada con enfoque en diseño moderno, animaciones y arquitectura de componentes.  
-**Stack:** React · TypeScript · Vite · CSS
-
-### 📊 [Sistema Universitario & Análisis de Datos](https://github.com/Ander-2oo5/Sistema-Universitario_PHP)
-Aplicación de gestión académica y análisis de datos en **Python** con procesamiento estadístico y visualización gráfica sobre MySQL.  
-**Stack:** Python · Pandas · NumPy · Matplotlib · MySQL
+### 📚 Cloud y Aprendizaje Continuo
+[![Cloud & Learning](https://skillicons.dev/icons?i=aws,linux,sklearn,pytorch)](https://skillicons.dev)
 
 ---
 
-## 📊 Estadísticas de GitHub
+### 💻 Proyectos Destacados — Desarrollo Web Full Stack
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Ander-2oo5&theme=highcontrast&hide_border=false&locale=es&short_numbers=false&mode=weekly)](https://git.io/streak-stats)
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| 🎫 [**HelpDesk TI & Métricas SLA**](https://github.com/Ander-2oo5/helpdesk-sla-fullstack) | Mesa de ayuda TI con autenticación **JWT**, roles (`ADMIN`/`AGENT`/`CLIENT`), cálculo automático de **SLA**, **Swagger**, pruebas **JUnit 5 + Mockito** y **Docker Compose**. | `Java 17` `Spring Boot 3` `React` `TypeScript` `PostgreSQL` `Docker` |
+| 💊 [**Sistema de Gestión de Farmacia v2.0**](https://github.com/Ander-2oo5/Sistema-Farmacia_v2.0) | Plataforma administrativa de ventas e inventario con autenticación basada en roles **JWT**, integración con **API RENIEC** y panel de métricas. | `Java` `Spring Boot` `Angular` `TypeScript` `MySQL` `Chart.js` |
+
+### 📊 Proyectos Destacados — Data Analytics & Machine Learning
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| 📈 [**Retail Sales & Inventory Analytics — Perú**](https://github.com/Ander-2oo5/retail-sales-analytics-peru) | Pipeline ETL sobre `5,245` registros con auditoría de calidad, **Modelo Estrella y KPIs SQL** (CTEs, Window Functions, Pareto ABC 80/20), medidas **DAX** para **Power BI** y gráficos ejecutivos. | `Python` `Pandas` `SQL` `Power BI` `DAX` `Matplotlib` |
+| 🤖 [**Predicción de Fuga de Clientes (Churn ML)**](https://github.com/Ander-2oo5/customer-churn-prediction-ml) | Modelo predictivo sobre `6,000` clientes comparando Logistic Regression, Random Forest y Gradient Boosting (**ROC-AUC `0.8228`**), matriz de confusión y priorización de retención. | `Python` `Scikit-Learn` `Pandas` `NumPy` `Matplotlib` |
 
 ---
 
-## 📫 Contacto
+### 📊 Estadísticas de GitHub
+<div align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=Ander-2oo5&theme=dark&ring=00C471&fire=00C471&currStreakLabel=00C471&hide_border=false&locale=es&mode=weekly" alt="GitHub Streak" />
+  </a>
+</div>
 
-- 🌐 **Portafolio:** [andersonfloresruiz.vercel.app](https://andersonfloresruiz.vercel.app)
-- 💼 **LinkedIn:** [linkedin.com/in/andersson-jaren-flores-ruiz-603a9a3a4](https://www.linkedin.com/in/andersson-jaren-flores-ruiz-603a9a3a4/)
-- 📧 **Correo:** andersonfloresruiz@gmail.com
-- 🐙 **GitHub:** [github.com/Ander-2oo5](https://github.com/Ander-2oo5)
+---
+
+### 🤝 Conecta conmigo
+<div>
+  <a href="https://andersonfloresruiz.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portafolio-00C471?style=for-the-badge&logo=vercel&logoColor=black" alt="Portafolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/andersson-jaren-flores-ruiz-603a9a3a4/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:andersonfloresruiz@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Ander-2oo5" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
+
+### 💼 ¿Reclutador o Tech Lead?
+> [!IMPORTANT]
+> 📄 **[Descargar mi CV actualizado (PDF)](https://andersonfloresruiz.vercel.app/Flores_Andersson_CV.pdf)** · 🌐 **[Ver mi Portafolio Web](https://andersonfloresruiz.vercel.app)**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00C471&height=120&section=footer" alt="footer"/>
