@@ -31,6 +31,14 @@ Construyo e integro aplicaciones web *end-to-end* con **Java, Spring Boot, React
 Proyecto *end-to-end* de **Análisis de Datos y BI**: pipeline ETL en **Python (Pandas/NumPy)** con auditoría de calidad de datos, **Modelo Estrella y KPIs en SQL** (CTEs, Window Functions, Pareto ABC 80/20), medidas **DAX para Power BI** y visualizaciones ejecutivas.  
 **Stack:** Python · Pandas · NumPy · SQL · Power BI · DAX · Matplotlib
 
+### 🤖 [Predicción de Fuga de Clientes (Customer Churn) — ML](https://github.com/Ander-2oo5/customer-churn-prediction-ml)
+Modelo predictivo de fuga de clientes en **Python y Scikit-Learn** comparando Logistic Regression, Random Forest y Gradient Boosting (ROC-AUC `0.8228`), con matriz de confusión, importancia de variables y priorización de retención.  
+**Stack:** Python · Scikit-Learn · Pandas · NumPy · Matplotlib
+
+### 📦 [Pronóstico de Demanda & Optimización de Inventario — ML + SQL](https://github.com/Ander-2oo5/demand-forecasting-inventory-ml)
+Pronóstico de demanda diaria por SKU con ingeniería de *lags* y estacionalidad (Gradient Boosting con **MAPE 8.20%**, -40% error vs. baseline), cálculo de **Stock de Seguridad / Punto de Reorden (ROP)** y alertas SQL.  
+**Stack:** Python · Scikit-Learn · Time Series · SQL · Pandas · Matplotlib
+
 ### 💊 [Sistema de Gestión de Farmacia v2.0](https://github.com/Ander-2oo5/Sistema-Farmacia_v2.0)
 Plataforma web administrativa para gestión de farmacia con control de inventario, ventas, autenticación basada en roles con **JWT**, integración con **API de RENIEC** y panel de métricas.  
 **Stack:** Java · Spring Boot · Angular · TypeScript · MySQL · Chart.js
